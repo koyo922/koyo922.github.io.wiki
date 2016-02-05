@@ -1,10 +1,3 @@
----
-title: "Jekyll 折腾记录"
-date: 2016-02-04 22:20:00
-tags: Jekyll config Markdown
-description: 花了两天时间，总算用Jekyll搭建好了一个个人博客；本地和Github都能用；代码高亮，有行号，支持高级Markdown扩展。
----
-
 <style>
 .koyo-li {
 	margin-top: 2em;
@@ -14,6 +7,7 @@ description: 花了两天时间，总算用Jekyll搭建好了一个个人博客�
 {::options parse_block_html="true" /}
 
 ## 目录
+
 * TOC
 {:toc}
 
@@ -25,9 +19,9 @@ description: 花了两天时间，总算用Jekyll搭建好了一个个人博客�
 
 ##### 1) 在本机上安装Jekyll（顺便鄙视一下某社比 **GFW** 还要变态的网络代理）
 
-{% highlight bash %}
+``` bash
 sudo gem install -n /usr/local/bin --http-proxy=http://proxy.xxx.co.jp:8080 jekyll
-{% endhighlight %}
+```
 
 1. 可能不需要sudo
 2. Mac OSX EI Caption (10.11.2)以上版本引入了“rootless”的概念，禁止对一部分系统目录的读写（即使sudo也不行）；可以禁用该属性或者通过`-n /usr/local/bin`的方法来将软件安装到非关键区域[^non-critical]
