@@ -18,6 +18,7 @@
 
 ``` bash
 sudo gem install -n /usr/local/bin --http-proxy=http://proxy.xxx.co.jp:8080 jekyll
+echo "here"
 ```
 
 1. 可能不需要sudo
